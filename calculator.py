@@ -31,3 +31,14 @@ def multiply(a: Number, b: Number) -> Number:
     12
     """
     return a * b
+
+
+def divide(a: Number, b: Number) -> float:
+    """Return a / b. Raises ValueError if b is zero.
+
+    >>> divide(7, 2)
+    3.5
+    """
+    if b == 0:
+        raise ValueError("Cannot divide by zero")
+    return a / b
