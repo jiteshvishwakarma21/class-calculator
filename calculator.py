@@ -13,3 +13,12 @@ def add(a: Number, b: Number) -> Number:
     5
     """
     return a + b
+
+
+def subtract(a: Number, b: Number) -> Number:
+    """Return the difference a - b.
+
+    >>> subtract(5, 3)
+    2
+    """
+    return a - b
