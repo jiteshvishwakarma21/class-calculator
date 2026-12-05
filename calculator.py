@@ -22,3 +22,12 @@ def subtract(a: Number, b: Number) -> Number:
     2
     """
     return a - b
+
+
+def multiply(a: Number, b: Number) -> Number:
+    """Return the product of a and b.
+
+    >>> multiply(3, 4)
+    12
+    """
+    return a * b
